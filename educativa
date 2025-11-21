@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cultura General - Plataforma Educativa</title>
+  <style>
+    :root{--accent:#6c63ff;--bg:#f7f8fb;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, Roboto, Arial, sans-serif;background:var(--bg);color:#222}
+    header{background:linear-gradient(90deg,var(--accent),#4a90e2);color:#fff;padding:28px 16px;text-align:center}
+    header h1{margin:0;font-size:clamp(20px,4vw,32px)}
+    nav{display:flex;gap:12px;justify-content:center;padding:12px;background:transparent;flex-wrap:wrap}
+    nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,0.08);font-weight:600}
+    .container{max-width:1100px;margin:26px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(35,35,70,0.06)}
+    .hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .hero .lead{flex:1}
+    h2{margin-top:0}
+    ul{padding-left:18px}
+    footer{background:#111827;color:#fff;text-align:center;padding:18px;margin-top:26px;border-top:4px solid rgba(255,255,255,0.04)}
+    .quiz button{margin:8px 6px;padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+    @media (max-width:520px){nav{gap:8px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Plataforma de Cultura General</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#historia">Historia</a>
+      <a href="#geografia">Geografía</a>
+      <a href="#arte">Arte</a>
+      <a href="#ciencia">Ciencia</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#recursos">Recursos</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="card hero">
+      <div class="lead">
+        <h2>Bienvenido a Cultura General</h2>
+        <p>Una web educativa con explicaciones claras y ejemplos para aprender sobre historia, geografía, arte y ciencia. Ideal para estudiar, preparar exposiciones o simplemente aprender algo nuevo cada día.</p>
+        <p>Elige una sección del menú para comenzar.</p>
+      </div>
+    </section>
+
+    <section id="historia" class="card">
+      <h2>Historia</h2>
+      <p>Resumenes breves y líneas de tiempo de los periodos más importantes:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Edad Antigua</h3>
+          <p>Civilizaciones clave: Egipto, Mesopotamia, Grecia y Roma. Conceptos: imperios, mitos, invenciones tempranas.</p>
+        </div>
+        <div class="card">
+          <h3>Edad Media</h3>
+          <p>Feudalismo, reinos, comercio y cambios culturales. Inicio de universidades y viajes comerciales.</p>
+        </div>
+        <div class="card">
+          <h3>Edad Moderna</h3>
+          <p>Renacimiento, descubrimientos geográficos, revoluciones científicas y políticas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="geografia" class="card">
+      <h2>Geografía</h2>
+      <p>Conceptos claves: continentes, clima, hidrografía y países importantes. Aprende a leer mapas y entender regiones.</p>
+      <ul>
+        <li>Continentes y océanos</li>
+        <li>Climas y biomas</li>
+        <li>Ríos y montañas importantes</li>
+      </ul>
+    </section>
+
+    <section id="arte" class="card">
+      <h2>Arte</h2>
+      <p>Historia del arte en resumen: movimientos (Renacimiento, Barroco, Impresionismo, Modernismo). Obras y artistas representativos.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Pintura</h3>
+          <p>Técnicas, grandes pintores y obras famosas.</p>
+        </div>
+        <div class="card">
+          <h3>Música</h3>
+          <p>Períodos musicales y compositores relevantes.</p>
+        </div>
+        <div class="card">
+          <h3>Arquitectura</h3>
+          <p>Estilos y ejemplos icónicos por época.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ciencia" class="card">
+      <h2>Ciencia</h2>
+      <p>Explicaciones sencillas de conceptos que aparecen en la cultura general:</p>
+      <ul>
+        <li>Ley de la gravedad (idea general)</li>
+        <li>Átomos y moléculas (conceptos básicos)</li>
+        <li>Método científico</li>
+      </ul>
+    </section>
+
+    <section id="quiz" class="card">
+      <h2>Quiz rápido</h2>
+      <p>Prueba tus conocimientos con preguntas rápidas:</p>
+      <div class="quiz" id="quiz-area">
+        <p id="pregunta">¿Cuál es la capital de Francia?</p>
+        <div>
+          <button onclick="respuesta('A')">A) París</button>
+          <button onclick="respuesta('B')">B) Madrid</button>
+          <button onclick="respuesta('C')">C) Roma</button>
+        </div>
+        <p id="feedback" style="font-weight:700;margin-top:10px"></p>
+      </div>
+    </section>
+
+    <section id="recursos" class="card">
+      <h2>Recursos</h2>
+      <p>Materiales y enlaces útiles (puedes añadir enlaces reales):</p>
+      <ul>
+        <li>Videos explicativos</li>
+        <li>Documentos PDF descargables</li>
+        <li>Simuladores y mapas interactivos</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p>¿Quieres más temas o ayuda? Escríbenos: contacto@educativo.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Plataforma de Cultura General - Hecho para aprender</p>
+  </footer>
+
+  <script>
+    function respuesta(op){
+      const feedback = document.getElementById('feedback');
+      if(op==='A') feedback.textContent = '¡Correcto! París es la capital de Francia.';
+      else feedback.textContent = 'Incorrecto. Intenta otra vez.';
+    }
+  </script>
+</body>
+</html>
